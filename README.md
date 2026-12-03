@@ -20,6 +20,10 @@ An n8n workflow that helps ShopNow front-desk support agents route a production 
 
 The screenshot above is the workflow open at the live n8n URL: Manual Trigger on the left, the Incident Routing Agent in the centre with its Groq Chat Model and two Google Sheets tools below it, and the validation, retry, and summary branches on the right.
 
+## Demo Video
+
+▶ **[Watch the demo video](https://nagarro-my.sharepoint.com/:v:/p/ankush02/IQDVrSuROFJVR6_uFxdINy-PAdGjSLNH59uccrpcunkmU2A?e=qWOYcX)** — a walkthrough of the ShopNow Smart Incident Response Agent running in n8n (a Nagarro account may be required to view it).
+
 ## Workflow JSON
 
 The exact workflow exported from the live n8n instance is saved in this repository as:
